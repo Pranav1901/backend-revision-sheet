@@ -1,0 +1,5 @@
+# Files the Vercel CLI must not upload
+src/content/projects.js
+node_modules
+dist
+CLAUDE.md
